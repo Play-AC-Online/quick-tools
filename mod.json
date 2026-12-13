@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "playac.quick-tools",
+  "name": "Quick Tools",
+  "version": "1.0.0",
+  "authors": ["Play AC Online"],
+  "description": "Switch tools without opening your pockets. D-pad right takes out the next tool you carry, D-pad left the previous one, and going past either end puts it away.",
+  "tags": ["quality-of-life", "scripts"],
+  "scope": "client",
+  "scripts": { "main": "main.lua", "events": ["button_pressed"] },
+  "permissions": ["hold_tool"],
+  "assets_original": true
+}
